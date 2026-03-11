@@ -1,0 +1,2034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+
+        /* navbar */
+
+        body{
+            margin: 0%;
+        }
+        .navbar{
+            display: flex;
+            align-items: baseline;
+            border: 2px solid black;
+            height: 60px;
+            gap: 10px;
+            background-color: black;
+            font-size: 2rem;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-family: sans-serif;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60px;
+            z-index: 1000;
+
+           
+        }
+        .navbar-one{
+            display: flex;
+            align-items: baseline;
+            /* justify-content: center; */
+            /* border: 2px solid white; */
+            position: relative;
+            bottom: 23px;
+            gap: 29px;
+            background-color: black;
+            color: white;
+            font-size: 0.9rem;
+            width: 60%;
+            font-weight: bold;
+        }
+        .navbar img{
+            width: 100px;
+            height: 60px;
+
+        }
+        .navbar-end{
+            display: flex;
+            /* border: 2px solid white; */
+            align-items: baseline;
+            gap: 10px;
+            margin-left: 350px;
+            width: 60%;
+            padding-right: 30px;
+            /* margin-left: 60%; */
+        }
+        .navbar-end button{
+            width: 90px;
+            height: 35px;
+            border-radius: 15px;
+            /* padding-top: 10px;
+            padding-bottom: 10px; */
+            /* margin-left: 30px; */
+        }
+        .signup button{
+            padding-left: 20px;
+            padding-right: 20px;
+            /* padding-top: 20px; */
+            /* padding-bottom: 20px; */
+        }
+        .navbar-end .navbar-img{
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            /* border: 2px solid white; */
+            /* padding-top: 15px; */
+            /* margin-top: 9px; */
+            position: relative;
+            top: 5px;
+            font-weight: bold;
+        }
+        .navbar-end .navbar-img img{
+            width: 20px;
+            height: 20px;
+
+        }
+        .navbar-end .navbar-img p{
+            position: relative;
+            bottom: 5px;
+            font-weight: bold;
+        }
+        .dropdown{
+           border: 2px solid white;
+            border-radius: 15px;
+            position: relative;
+            bottom: 12px;
+            width: 200px;
+            height: 42px;
+            /* background-color: brown; */
+            /* flex-basis: 300px; */
+            padding: 5px 20px 0px 20px;
+            text-align: center;
+            border: none;
+            outline: none;
+        
+        }
+        .dropdown select{
+            /* border: 2px solid white; */
+            background-color: black;
+            border-radius: 15px;
+            color: white;
+            width: 80px;
+            height: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            font-family: sans-serif;
+            border: none;
+            outline: none;
+            text-align: center;
+            text-align: justify;
+            position: relative;
+            bottom: -13px;
+            /* margin-top: 10px; */
+            
+            
+        }
+        /* .dropdown option{
+            width: 600px;
+        } */
+        .content{
+            /* border: 2px solid white; */
+            border-radius: 15px;
+            width: 100px;
+            /* background-color: brown; */
+            /* flex-basis: 300px; */
+            padding: 0px 10px 0px 10px;
+            text-align: center;
+        }
+        .content1{
+            /* border: 2px solid white; */
+            border-radius: 15px;
+            width: 60px;
+            /* background-color: brown; */
+            /* flex-basis: 300px; */
+            padding: 0px 0px 0px 0px;
+            text-align: center;
+        }
+        .content:hover{
+            background-color: #1A1A1A;
+        }
+        .content1:hover{
+            background-color: #1A1A1A;
+        }
+        /* .dropdown:hover{
+            background-color: #1A1A1A;
+            color: #1A1A1A;
+        } */
+        .dropdown select:hover{
+            background-color: #1A1A1A;
+        }
+        .option{
+            background-color: white;
+            color: black;
+            width: 200px;
+            padding: 10px 10px 10px 10px;
+        }
+        .option:focus{
+            width: auto;
+            /* min-width: 200px; */
+        }
+        .navbar-two{
+            display: flex;
+            gap: 550px;
+            /* border: 2px solid black; */
+            margin-left: 35px;
+            margin-right: 30px;
+            margin-top: 85px;
+            font-family: sans-serif;
+            
+        }
+        .navbar-three{
+            display: flex;
+            gap: 20px;
+            font-size: 0.9rem;
+            color: gray;
+        }
+        .ride{
+            font-size: 1.7rem;
+            position: relative;
+            bottom: 25px;
+            top: 6px;
+            font-weight: bold;
+            font-family: sans-serif;
+            /* border: 2px solid black; */
+            border-radius: 39px;
+            padding: 3px;
+            padding-top: 3px;
+            /* margin-top: 3px; */
+            margin: 0%;
+            margin-bottom: 2px;
+            width: 60px;
+            height: 50px;
+        }
+        .ride p{
+            position: relative;
+            bottom: 25px;
+        }
+        .ride:hover{
+            background-color: #F5F5F5;
+        }
+        .navbar-three p:hover{
+            color: black;
+        }
+
+        /* section 2 */
+
+        .container{
+            display: flex;
+            gap: 30px;
+            margin-left: 40px;
+            margin-right: 20px;
+            margin-top: 20px;
+        }
+        .request{
+            /* border: 2px solid black; */
+            width: 600px;
+            height: 600px;
+
+        }
+
+
+        .request1{
+            /* border: 2px solid black; */
+            display: flex;
+            gap: 10px;
+            margin-top: 30px;
+            font-size: 1.2rem;
+            /* font-weight: bold; */
+            font-family: sans-serif;
+        }
+        .request a{
+            color: black;
+        }
+        .request-image img{
+            width: 600px;
+            height: 600px;
+        }
+        .heading{
+            /* border: 2px solid black; */
+            position: relative;
+            bottom: 35px;
+        }
+        .heading h1{
+            font-size: 3.4rem;
+            font-family: sans-serif;
+           
+        }
+        .heading1{
+            /* border: 2px solid black; */
+            position: relative;
+            bottom: 30px;
+        }
+        .heading1 i{
+            color: #25A154;
+        }
+        .heading1 b{
+            font-family: sans-serif;
+            padding-left: 15px;
+        }
+        .request p{
+            position: relative;
+            bottom: 38px;
+            padding-left: 30px;
+        }
+
+        .button-class button{
+            height:50px;
+            width: 190px;
+            border-radius: 99px;
+            font-size: 1.2rem;
+            background-color: #F3F3F3;
+            border: none;
+            outline: none;
+            
+        }
+
+        .subhead2{
+            display: flex;
+            border: 2px solid black;
+            margin-top: 20px;
+            height: 45px;
+            width: 350px;
+            border-radius: 9px;
+            padding-left: 10px;
+            background-color: #F3F3F3;
+            border: none;
+            outline: none;
+        }
+
+        .subhead2 label{
+            position: relative;
+            bottom: 30px;
+            padding-left: 9px;
+            
+            
+        }
+
+        .subhead2 input{
+            height: 39px;
+            border: none;
+            outline: none;
+            width: 300px;
+            background-color: #F3F3F3;
+        }
+
+        .subhead2 i{
+            position: relative;
+            top: 13px;
+        }
+
+        .subhead3{
+            display: flex;
+            border: 2px solid black;
+            margin-top: 15px;
+            height: 45px;
+            width: 350px;
+            border-radius: 9px;
+            padding-left: 10px;
+            background-color: #F3F3F3;
+            border: none;
+            outline: none;
+        }
+
+        .subhead3 label{
+            position: relative;
+            bottom: 30px;
+            padding-left: 9px;
+           
+        }
+        .subhead3 input{
+            height: 39px;
+            width: 300px;
+            border: none;
+            outline: none;
+            background-color: #F3F3F3;
+        }
+        .subhead3 i{
+            position: relative;
+            top: 13px;
+        }
+
+        /* .input-box i{
+            border: 2px solid black;
+            position: relative;
+            bottom: 20px;
+
+        } */
+
+        .subhead4{
+            display: flex;
+            /* border: 2px solid black; */
+
+        }
+        .subhead4 i{
+            /* border: 2px solid black; */
+            /* margin-right: 20px; */
+            /* padding-right: 20px; */
+            position: relative;
+            right: 10px;
+            font-size: 1.3rem;
+           
+        }
+        .line{
+            /* border: 2px solid black; */
+            width: 70px;
+            transform: rotate(90deg);
+            position: relative;
+            top: 8px;
+            right: 15px;
+            background: black;
+            font-weight: bold;
+        }
+        
+
+        .button1{
+            margin-top: 20px;
+        }
+        .button1 button{
+            width: 130px;
+            height: 45px;
+            font-size: 1.2rem;
+            border-radius: 10px;
+            color: white;
+            background-color: black;
+            border: none;
+            outline: none;
+        }
+
+
+        /* section 5 */
+
+         .box{
+            /* border: 2px solid black; */
+            margin-left: 50px;
+            margin-right: 50px;
+        }
+        .box h1{
+            font-family: sans-serif;
+            font-weight: bold;
+        }
+        .box1{
+            /* width: 380px; */
+            height: 180px;
+            display: flex;
+            gap: 20px;
+            /* column-gap: 30px; */
+            margin-top: 20px;
+            /* background-color: #F3F3F3; */
+            /* border: 2px solid black; */
+            /* border-radius: 10px; */
+        }
+        .box1 a{
+            text-decoration: none;
+            color: black;
+
+        }
+        .box2{
+            display: flex;
+            gap: 10px;
+            padding: 1px 13px 10px 15px;
+            /* border: 2px solid black; */
+            background-color:#F3F3F3;
+            /* border: 2px solid black; */
+            border-radius: 10px;
+            width: 350px;
+        }
+    
+        .box3 button{
+            width: 80px;
+            height: 40px;
+            border-radius: 25px;
+            margin-top: 10px;
+            border: none;
+            outline: none;
+            font-family: sans-serif;
+            background-color: white;
+            font-weight: bold;
+        }
+        .box3 h3{
+            font-family: sans-serif;
+        }
+        .box3 p{
+            font-family: sans-serif;
+            font-size: 0.8rem;
+        }
+        .box3 button:hover{
+            background-color: #F3F3F3;
+        }
+        .box4{
+            text-align: end;
+            padding-top: 30px;
+        }
+        .box4 img{
+            width: 130px;
+            height: 130px;
+        }
+
+
+        /* section 1 */
+
+        .container-1{
+            display: flex;
+            gap: 20px;
+        }
+        /* .content-1{
+            border: 2px solid black;
+        } */
+        .para{
+            /* border: 2px solid black; */
+            width: 300px;
+        }
+        .booking{
+            display: flex;
+            gap: 5px;
+            /* justify-content: center; */
+            /* text-align: center; */
+        }
+        .booking input{
+            height: 40px;
+            text-align: center;
+            
+
+        }
+        .date input{
+            width: 150px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+        }
+        .booking select{
+            width: 160px;
+            height: 44px;
+            text-align: center;
+            font-size: 1.2rem;
+            /* border: 2px solid black; */
+            margin-left: 0%;
+            border: none;
+            outline: none;
+
+        }
+        .time i{
+            position: relative;
+            left: 30px;
+            /* border: 2px solid black; */
+            
+        }
+        .date i{
+            position: relative;
+            left: 30px;
+        }
+        .time select{
+            border-radius: 10px;
+        }
+        .booking p{
+            position: relative;
+            left: 25px;
+        }
+        .next{
+            margin: 30px;
+            margin-left: 50px;
+            margin-right: 30px;
+            /* border: 2px solid black; */
+           
+        }
+        .next button{
+            width: 300px;
+            height: 40px;
+            background-color: black;
+            color: white;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 1.3rem;
+            padding: 9px 0px 9px 0px;
+        }
+        .date p{
+            color: gray;
+            
+            
+        }
+
+        .time p{
+            color: gray;
+        }
+
+
+        .container-1{
+            margin-left: 18px;
+            margin-bottom: 40px;
+        }
+        /* .container-1 h1{
+            position: relative;
+            right: 20px;
+        } */
+        .container-2{
+            /* border: 2px solid black; */
+            border-radius: 10px;
+            width: 750px;
+            height: 360px;
+            margin-left: 40px;
+            padding-top: 60px;
+            background-image: url(https://tb-static.uber.com/prod/udam-assets/5152cc71-a5b0-4fbd-aeb8-bee896efcd48.png);
+            background-repeat: no-repeat;
+            background-position: right;
+            background-color: #9DCDD6;
+        }
+        .plan{
+            position: relative;
+            left: 40px;
+            /* border: 2px solid black; */
+        }
+
+        .plan h1{
+            font-size: 3rem;
+        }
+        .container-3{
+            position: relative;
+            left: 22px;
+            /* border: 2px solid black; */
+        }
+        .para-1 p{
+            font-size: 1.1rem;
+            font-weight: bold;
+        } 
+
+
+
+
+        .one{
+            display: flex;
+            gap: 15px;
+        }
+
+        .container-5{
+            /* border: 2px solid black; */
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-top: 80px;
+            margin-right: 60px;
+            height: 390px;
+            padding-left: 15px;
+        }
+        .container-5 .para-2 p{
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: sans-serif;
+        }
+        .one i{
+            position: relative;
+            top: 23px;
+            font-size: 1.3rem;
+        }
+        .one p{
+            font-size: 1.2rem;
+            font-family: sans-serif;
+        }
+        .para-3 a{
+            position: relative;
+            top: 30px;
+            font-size: 1.3rem;
+            color: black;
+            text-decoration: underline dotted black;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 1.7px;
+        }
+
+
+        /* section 3 */
+
+         .container-11{
+            border: 2px solid black;
+            display: flex;
+            gap: 110px;
+            margin-left: 70px;
+            margin-right: 70px;
+            background-color: black;
+        }
+        .container-12{
+            /* border: 2px solid white; */
+            width: 500px;
+        }
+        /* .image-11{
+            border: 2px solid white;
+        } */
+        .image-11 img{
+            width: 500px;
+            height: 490px;
+            background-color: black;
+        }
+        .para-8{
+            margin-top: 150px;
+        }
+        .para-8 h1{
+            font-size:2.4rem;
+            color: white;
+            font-family: sans-serif;
+        }
+        .container-12 p{
+            font-size: 1.2rem;
+            color: white;
+            font-family: sans-serif;
+
+        }
+        .try{
+            margin-top: 40px;
+        }
+        .try button{
+            width: 150px;
+            height: 50px;
+            padding: 10px 30px 30px 30px;
+            text-align: center;
+            /* margin-left: 10px; */
+            border-radius: 10px;
+            background-color: white;
+            color: black;
+            border: none;
+            outline: none;
+            font-size: 1.2rem;
+            font-family: sans-serif;
+        }
+        .class{
+            border: 2px solid black;
+            margin: 0px 0px 0px 0px;
+            background-color: black;
+        }
+        
+        /* section 4 */
+
+        .container-15{
+            /* border: 2px solid black; */
+            display: flex;
+            gap: 90px;
+            margin-left: 50px;
+            margin-right: 50px;
+            margin-bottom: 100px;
+
+        }
+        .container-16{
+            /* border: 2px solid black; */
+            width: 600px;
+            height: 300px;
+            margin-top: 120px;
+
+        }
+        .container-16 img{
+            width: 600px;
+            height: 300px;
+        }
+        .container-17{
+            /* border: 2px solid black; */
+            margin-top: 120px;
+        }
+        .container-17 h1{
+            font-size: 2.4rem;
+            font-family: sans-serif;
+            margin-bottom: 10px;
+        }
+        .container-17 p{
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            font-family: sans-serif;
+            margin-top: 40px;
+        }
+        .sub a{
+           
+            /* border: 2px solid black; */
+            /* margin-top: 300px; */
+            font-size: 1.2rem;
+            /* color: gray; */
+            text-decoration-color: gray;
+            text-underline-offset: 9px;
+            font-family: sans-serif;
+
+        }
+
+
+
+
+        .sub a{
+        position: relative;
+        /* text-decoration: none; */
+        color: black;
+        transition: color 0.3s ease;
+        }
+
+        .sub a::after{
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -3px;
+        width: 100%;
+        height: 3px;
+        background: black;
+
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease;
+        }
+
+        /* .sub a:hover{
+        color: #007bff;
+        } */
+
+        .sub a:hover::after{
+        transform: scaleX(1);
+        }
+
+
+
+
+        /* section 6 */
+
+
+
+         .box6{
+            /* border: 2px solid black; */
+            margin-left: 50px;
+            margin-right: 50px;
+            margin-bottom: 60px;
+        }
+        .box6 h1{
+            font-size: 2rem;
+            font-family: sans-serif;
+            padding-bottom: 20px;
+        }
+        .box7{
+            display: flex;
+            gap: 40px;
+        }
+        .box8{
+            width: 350px;
+            height: 550px;
+            /* border: 2px solid black; */
+        }
+        .box8 img{
+            width: 350px;
+            height: 327px;
+        }
+        .box8 a{
+            text-decoration: none;
+            color: black;
+            font-family: sans-serif;
+        }
+        .box8 p{
+            font-family: sans-serif;
+            margin-bottom: 30px;
+            /* font-size: 0.9rem; */
+            line-height: 24px;
+        }
+        .box8 button{
+            width: 200px;
+            height: 50px;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            color: white;
+            background-color: black;
+            border: none;
+            outline: none;
+            /* margin-left: 20px; */
+        }
+
+
+
+        /* section 7 */
+
+
+         .container20{
+            border: 2px solid black;
+            margin-left: 40px;
+            margin-right: 40px;
+            background-color: black;
+        }
+        .box20{
+            display: flex;
+            gap: 100px;
+            height: 500px;
+        }
+        .box21{
+            border: 2px solid black;
+            background-color: black;
+        }
+        .box21 h1{
+            font-size: 2.4rem;
+            font-family: sans-serif;
+            color: white;
+        }
+        .box21 p{
+            font-size: 1.1rem;
+            font-family: sans-serif;
+            color: white;
+        }
+        .box22{
+            border: 2px solid black;
+            padding-top: 80px;
+            background-color: black;
+        }
+        .box22 img{
+            width: 500px;
+            height: 300px;
+        }
+        .box21 li{
+            line-height: 40px;
+            font-size: 1.1rem;
+            font-family: sans-serif;
+        }
+        .box21 a{
+            color: white;
+            text-decoration: none;
+            text-decoration: underline;
+            text-underline-offset: 7px;
+            font-weight: 100;
+        }
+        .box23 button{
+            width: 150px;
+            height: 50px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            margin-right: 20px;
+            margin-top: 10px;
+            font-family: sans-serif;
+        }
+        .box23 a{
+            font-size: 1.2rem;
+            font-family: sans-serif;
+        }
+        .container21{
+            border: 2px solid black;
+            margin: 0%;
+            background-color: black;
+        }
+
+
+        /* section 8 */
+
+
+
+
+        .box40{
+            /* border: 2px solid black; */
+            background-color: #F6F6F6;
+            display: flex;
+            gap: 30px;
+        }
+        .box41{
+            /* border: 2px solid red; */
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            background-color: white;
+            width: 530px;
+        }
+        .box42 img{
+            width: 200px;
+            height: 200px;
+        }
+        .box42{
+            background-color: white;
+            /* border: 2px solid black; */
+        }
+        .box43{
+            /* border: 2px solid black; */
+            /* text-align: center; */
+            width: 320px;
+            padding-top: 50px;
+            background-color: white;
+        }
+        .box43 h3{
+            font-size: 1.5rem;
+            font-family: sans-serif;
+            
+        }
+        .box43 p{
+            position: relative;
+            bottom: 15px;
+            font-family: sans-serif;
+        }
+        .box43 i{
+            position: relative;
+            top: 17px;
+            left: 24px;
+        }
+        .box43 .arrow{
+            position: relative;
+            /* top: 50px; */
+            left: 100px;
+            bottom: 80px;
+        }
+        .box44{
+            background-color: #F6F6F6;
+            height: 400px;
+            width: 1180px;
+            padding: 40px;
+        }
+        .box44 h1{
+            font-family: sans-serif;
+        }
+        
+
+
+        /* section 9 */
+
+
+        .box50{
+            border: 2px solid black;
+            margin-left: 50px;
+            margin-right: 50px;
+            padding-top: 90px;
+            background-color: black;
+        }
+        .box51 img{
+            width: 100px;
+            height: 60px;
+
+        }
+        .box53{
+            /* border: 2px solid black; */
+            width: 120px;
+            height: 70px;
+            margin-top: 20px;
+            margin-left: 23px;
+            font-size: 1rem;
+        }
+        .box53 a{
+            text-decoration: none;
+            color: white;
+            font-family: sans-serif;
+        }
+        .box53:hover{
+            border-bottom: 2px solid white;
+            /* border: none; */
+        }
+        .box54{
+            display: flex;
+            gap: 200px;
+            margin-top: 15px;
+            margin-left: 23px;
+        }
+        .box54 a{
+            text-decoration: none;
+            color: white;
+            font-family: sans-serif;
+        }
+        .box54 h3{
+            font-family: sans-serif;
+            color: white;
+            /* margin-bottom: 15px; */
+        }
+        .box54 p:hover{
+            color: grey;
+        }
+        .box55 img{
+            width: 150px;
+            height: 80px;
+        }
+        .box56{
+            display: flex;
+            gap: 780px;
+            /* padding: 20px; */
+        }
+        .box56 p{
+            color: grey;
+            font-size: 0.8rem;
+        }
+        .box57{
+            display: flex;
+            gap: 30px;
+            
+        }
+        .box57 a{
+            text-decoration: none;
+        }
+        .box57 p:hover{
+            color: white;
+        }
+
+        .box60{
+            /* border: 2px solid black; */
+            height: 100px;
+            text-align: center;
+            /* padding-top: 50px; */
+            /* position: relative;
+            top: 30px; */
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background-color: white;
+            
+        }
+        .box60 button{
+            position: relative;
+            top: 30px;
+            width: 97%;
+            height: 50px;
+            font-size: 1.2rem;
+            background-color: black;
+            color: white;
+            font-family: sans-serif;
+            /* padding: 13px 0px 13px 0px; */
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            border: 2px solid white;
+        }
+        .box61{
+            border: 2px solid black;
+            background-color: black;
+            margin-bottom: 90px;
+            /* position: fixed;
+            top: 0; */
+        }
+        /* .box70{
+            border: 2px solid white;
+        } */
+
+
+
+    
+    </style>
+
+
+
+
+</head>
+<body>
+    
+    <div class="navbar">
+
+        <div>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAACUCAMAAABLLAe1AAAAY1BMVEUAAAD////q6uowMDBoaGjLy8sZGRmLi4seHh7g4OCSkpLW1taAgIAjIyPOzs7ExMTz8/M+Pj41NTWampqvr69PT0+hoaFXV1cJCQkqKipubm6+vr50dHS2trYTExNKSkpfX1+QhiKsAAADf0lEQVR4nO3Y65aqIAAFYMKMvIyammjeev+nPNw0oWaW58zU5Fn7+1OBtmQrCBACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADx2qxE+is1vai9JWlDap7yfl8Vcu7TWO/k7YO6WHQBRSUepR8SX6+JVLew0EgAAQAAJAAAhgXQBD80USw9Mu8blWB7BvqRRV+f2fxKmsCtLuVsSrquq5+IMiTfx3foJWBXAknfw0fM8+OLxVZWwqZPJnTCpV7JzwVlYFcEp3lmJx6DWzqiKui1UAnTlv6wHQyNzfbGpsPz3UdZw5dYH+LxWAOW/zAegW+mXIita0qTQJ6K4h6lgc9rouUCsrNp0XREnUvLhRf2NtAH6sa7ww0J29lr/O6kfE9CsgL9XRqfxlAqAFb47vPAauDaC8PcVc3Wg6iq8fpbrH41zH1OEXMgVAr69ow7esC6Bf7gicVVkh7jOX/T7ji7pCJUKmAOLnN+C7VgXgbJhc1M31yKCaGy6rcjXuNyaA7NlX/wNWBVDatV4iC8+kkZ2Bnqw6NSlgJoD2udf+I9YEEFyd6lj1AXJST0e81FWyV6QmgIK8v39aDF307R13nwhMACF5f2sCSNyT9vo2888CoFsKQI1anVOafx3AVQdw/h8CGNSrvKjt0j21uoC7ALzokVGPAUV4h20oAH2lidPL1SLutha4PDqHkVw+CMnjee52Ariqh9Z+lx18KwD3NZirueBIGnUYJ49sJ4BRTed9q0yv8G8BOO9B9RYMPPPlboRQthNArVu7vNYLdQLY+csnRL/95CxXT4qtZlaRXhlsJwDCA53A1JcP0+7PcjGUzpPhQb/8EhWJDo/NI0gjJsdZdyCbCmBauUYdP3n5uC/nl9lyOUwZFwkN+VVvcmV65mC2itr9STR6OJkdIE62FcDH1GTqt+m0ieMGIDp9XxRVqvd9zHbAtDYWD0QpKhP9vZ33AzYSAMnLnS0rrXlA0Lv17DCdy5O7c9XSeVMBkIbRZRsoc6bCXmjVJ/vFvGmsrPYHZkDYVgBiPC/mzV1ajTWRDc7E/EfNdYK6PldzfdA5kwZe3urC0WSjhsctrAYnQ87D3k/a4urJLpyfBPGc1/IzJ3r4SxO/jMf7Ld6DPLdtSzZ686PxIU98681AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPh1fwB3DykVvQoE5QAAAABJRU5ErkJggg==" alt="">
+        </div>
+
+        <div class="navbar-one">
+            <div class="content">
+                <p>Ride</p>
+            </div>
+
+            <div class="content">
+                <p>Drive</p>
+            </div>
+
+            <div class="content">
+                <p>Business</p>
+            </div>
+
+            <div class="dropdown"  >
+                <!-- <p>About</p> -->
+                 <select name="" id="" style=" width: 100px;height:38px; padding: 5px 0px 5px 0px;">
+                    <option class="option" value=""  selected>About</option>
+                    <option class="option" value="" disabled selected>About Us</option>
+                    <option class="option" value="">Our offerings</option>
+                    <option class="option" value="">How uber works</option>
+                    <option class="option" value="">Sustainability</option>
+                    <option class="option" value="">Explore</option>
+                    <option class="option" value="">Newsroom</option>
+                    <option class="option" value="">investors relations</option>
+                    <option class="option" value="">Autonomous</option>
+                    <option class="option" value="">Blog</option>
+                    <option class="option" value="">careers</option>
+                 </select>
+            </div>
+
+
+            <div class="navbar-end">
+                <div class="navbar-img content1">
+                    <div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEnuD3MkhyfEcKgV3uzoAIFRANuENmUTBXVA&s" alt="">
+                    </div>
+
+                    <div>
+                         <p>EN</p>
+                    </div>
+                </div>
+
+
+
+                <div class="content1">
+                    <p>help</p>
+                </div>
+
+
+
+                <div class="content1">
+                    <p>Log in</p>
+                </div>
+
+
+                <div class="signup">
+                    <button>sign Up</button>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <div class="navbar-two">
+
+        <div class="ride">
+            <p>Ride</p>
+        </div>
+        <div class="navbar-three">
+
+            <div><p>Request a ride</p></div>
+            <div><p>Reserve a ride</p></div>
+            <div><p>See prices</p></div>
+            <div><p>Explore ride options</p></div>
+            <div><p>Airport rides</p></div>
+
+
+        </div>
+
+
+
+    </div>
+
+
+    <div class="container">
+
+        <div class="request">
+
+            <div class="request1">
+                <div>
+                    <i class="fa-solid fa-location-dot"></i> 
+                </div>
+            
+                <div>
+                    Vijayawada, IN   
+                </div>
+
+                <div>
+                    <a href="">   Change city</a>
+                </div>
+
+            </div>
+
+
+            <div class="heading">
+
+                <h1>Request a ride for now or later</h1>
+            </div>
+
+            <div class="heading1">
+
+                <i class="fa-solid fa-tag"></i><b>Up to 50% off your first 5 Uber rides. <span style="font-weight: 100;">T&Cs apply.*</span></b>
+            </div>
+
+            <p>*Valid within 15 days of signup.</p>
+
+
+
+
+
+
+            <!-- <div class="route">
+                <div class="point">
+                    <div class="dot"></div>
+                    <button>Pickup location</button>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="point">
+                    <div class="square"></div>
+                    <button>Dropoff location</button>
+                </div>
+            </div> -->
+
+
+            <div class="button-class">
+
+                <button> <i class="fa-solid fa-clock"></i> Pickup now   <i class="fa-solid fa-angle-down"></i></button>
+            </div>
+
+
+
+
+            <div class="subhead2">
+                <div>
+
+                    <i class="fa-solid fa-circle-dot"></i>
+                </div>
+
+
+                <div class="subhead4">
+
+                    <div class="input-box">
+                        <input type="text" >
+                        <label> Pickup location </label>
+                    </div>
+
+
+                    <div><i class="fa-solid fa-location-arrow"></i></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="line"><hr></div>
+
+
+            <div class="subhead3">
+
+                <div>
+                    <i class="fa-solid fa-square" ></i>
+                </div>
+
+                <div class="input-box">
+                    <input type="text">
+                    <label>Dropoff location</label>
+                </div>
+
+            </div>
+
+
+            <div class="button1">
+                <button>See prices</button>
+            </div>
+
+
+
+        
+        </div>
+
+
+
+
+        <div class="request-image">
+
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1344/height=1344/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy80MmEyOTE0Ny1lMDQzLTQyZjktODU0NC1lY2ZmZmUwNTMyZTkucG5n" alt="">
+        </div>
+
+
+
+
+
+
+
+    </div>
+
+
+    <div class="box">
+
+
+        <h1>Suggestions</h1>
+
+        <div class="box1">
+
+            <a href="">
+                <div class="box2">
+
+                    <div class="box3">
+                        <h3>Ride</h3>
+
+                        <p>Go anywhere with uber.Reuest a ride,hop in,and go.</p>
+
+
+                        <button>Details</button>
+                    </div>
+
+
+                    <div class="box4">
+                        <img src="https://mobile-content.uber.com/launch-experience/top_bar_rides_3d.png" alt="">
+                    </div>
+
+
+
+                </div>
+            </a>
+
+            <a href="">
+
+                <div class="box2">
+
+                    <div class="box3">
+                        <h3>Reserve</h3>
+
+                        <p>Reserve your ride in advance so you can relax on the day of your trip.</p>
+
+
+                        <button>Details</button>
+                    </div>
+
+
+                    <div class="box4">
+                        <img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt="">
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <a href="">
+
+                <div class="box2">
+
+                    <div class="box3">
+                        <h3>Intercity</h3>
+
+                        <p>Get convenient,affordable outstation cabsanytime at your door.</p>
+
+
+                        <button>Details</button>
+                    </div>
+
+
+                    <div class="box4">
+                        <img src="https://mobile-content.uber.com/launch-experience/intercity.png" alt="">
+                    </div>
+
+                    
+                </div>
+
+            </a>
+
+        </div>
+
+
+
+
+        <div class="box1">
+
+            <a href="">
+                <div class="box2">
+
+                    <div class="box3">
+                        <h3>Courier</h3>
+
+                        <p>Uber makes same-day item delivery easier than ever.</p>
+
+
+                        <button>Details</button>
+                    </div>
+
+
+                    <div class="box4">
+                        <img src="https://cn-geo1.uber.com/static/mobile-content/Courier.png" alt="">
+                    </div>
+
+
+
+                </div>
+            </a>
+
+
+            <a href="">
+                <div class="box2">
+
+                    <div class="box3">
+                        <h3>Rentals</h3>
+
+                        <p>Request a trip for a block of time and make multiple stops.</p>
+
+
+                        <button>Details</button>
+                    </div>
+
+
+                    <div class="box4">
+                        <img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png" alt="">
+                    </div>
+                </div>
+            </a>
+
+
+            <a href="">
+
+                <div class="box2">
+
+                    <div class="box3">
+                        <h3>Bike</h3>
+
+                        <p>Get affordable motorbike rides in minutes at your doorstep.</p>
+
+
+                        <button>Details</button>
+                    </div>
+
+
+                    <div class="box4">
+                        <img src="https://d1a3f4spazzrp4.cloudfront.net/car-types/haloProductImages/v1.1/Uber_Moto_India1.png" alt="">
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+
+    <div class="container-1">
+        <div>
+            <div class="plan">
+                <h1>Plan for later</h1>
+            </div>
+
+            <div class="content-1">
+                <div  class="container-2">
+                    <div class="container-3">
+                        <div class="para">
+                            <h1>Get your ride right with Uber Reserve</h1>
+                        </div>
+
+                        <div class="para-1"><p>Choose date and time</p></div>
+                    </div>
+
+                    <div class="booking">
+
+                        <div class="date">
+                            <p> Date</p>
+                            <i class="fa-solid fa-calendar-day"></i>
+                            <input type="date" value="">
+                        </div>
+
+
+                        <div class="time">
+                            <p>Time</p>
+                            <i class="fa-solid fa-clock"></i>
+                            
+                            <select name="" id=""> 
+                                <option value="">Time</option>
+
+                            </select>
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="next">
+                        <button>Next</button>
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <div class="container-5">
+
+
+            <div class="para-2">
+                <p>Benefits</p>
+            </div>
+            
+            <div class="one">
+
+                <div>
+                    <i class="fa-solid fa-calendar-day"></i>
+                </div>
+
+
+                <div>
+                    <p>Choose your exact pickup time up to 90 days in advance.</p>
+                </div>
+
+
+            </div>
+
+
+
+            <div class="one">
+
+                <div>
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+
+                <div>
+                    <p>Extra wait time included to meet your ride.</p>
+                </div>
+
+
+            </div>
+
+
+
+
+            <div class="one">
+
+                <div>
+                    <i class="fa-solid fa-credit-card"></i>
+                </div>
+
+
+                <div>
+                    <p>Cancel at no charge up to 60 minutes in advance.</p>
+                </div>
+
+
+            </div>
+
+
+            <div class="para-3"> 
+                <a href="">See terms</a>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+    </div>
+
+
+
+    <div class="class">
+        <div class="container-11">
+
+            <div class="container-12">
+
+                <div class="para-8">
+                    <h1>Uber One</h1>
+                </div>
+
+                <p>One membership for member pricing and experiences on rides, deliveries, and more.</p>
+
+
+                <div class="try">
+                    <button>Try it now</button>
+                </div>
+            </div>
+
+
+
+
+            <div class="image-11">
+                <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1152/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9jNjQyNWRmNC0zMTkwLTRmZTEtODY2Ni02YTVhZjJjMGEwNDkucG5n" alt="">
+            </div>
+
+
+
+
+
+        </div>
+
+    </div>
+
+
+    <div class="container-15">
+        <div class="container-16">
+
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1152/height=648/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mNzdhYTM4MC1hMzc4LTQ3YmYtOGI4OC1hYWJhMTU4N2VmZGQucG5n" alt="">
+
+        </div>
+
+
+
+
+
+
+        <div class="container-17">
+
+            <div>
+                <h1>Ride with friends seamlessly</h1>
+
+            </div>
+
+            <div>
+                <p>Riding with friends just got easier: set up a group ride in the Uber app, invite your friends, and arrive at your destination. Friends who ride together save together.</p>
+            </div>
+
+
+            <div class="sub">
+                <a href="">Learn more</a>
+            </div>
+
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+
+
+    <div class="box6">
+
+        <h1>Use the Uber app to help you travel your way</h1>
+        
+        <div class="box7">
+
+
+            <div class="box8">
+
+                <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=768/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy81NGY2MDE2MS1jZjZiLTQ0MDEtYTMwOS04YmIxOTZjMDAxNGMuanBn" alt="">
+            
+                <a href=""><h3>Ride options</h3></a>
+
+
+                <p>There’s more than one way to move with Uber, no matter where you are or where you’re 
+                    <br>headed next.</p>
+            
+                <button>Search ride options</button>
+            
+            </div>
+
+
+
+
+            <div class="box8">
+
+                <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=768/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mOWJhMjdjNC02NjVjLTRjY2EtODE2MS05ZTNmODdmNDk5OTQucG5n" alt="">
+            
+                <a href=""><h3>700+ airports</h3></a>
+
+
+                <p>You can request a ride to and from most major airports. <span><a href="" style="text-decoration: underline;">Schedule</a></span> a ride to the airport for one less thing to worry about.</p>
+            
+                <button style="width: 160px;">Search airports</button>
+            
+            </div>
+
+
+
+           <div class="box8">
+
+                <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=768/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9iOGMzOWRlMC02ZTEzLTQ4NWItYmE0NS02NjUxMTE3MGM2MmEuanBn" alt="">
+            
+                <a href=""><h3>15,000+ cities</h3></a>
+
+
+                <p>The app is available in thousands of cities worldwide, so you can request a ride even when you’re far from home.</p>
+            
+                <button style="width: 140px;">Search cities</button>
+            
+            </div>
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+    <div class="container21">
+        <div class="container20">
+            <div class="box20">
+
+                <div class="box21">
+
+                    <h1>Looking for business solutions?</h1>
+
+                    <p>Get information about how companies leverage <a href="">Uber for <br>Business: </a></p>
+
+                    <ul>
+
+                        <a href="">
+                        <li>Business travel</li>
+                        <li>Courtesy rides</li>
+                        <li>Meal programs </li>
+                        <li>Item delivery</li>
+                        </a>
+                    </ul>
+
+                    <div class="box23">
+
+                        <button>Get Started</button>
+
+                        <a href="">Check out our solutions</a>
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="box22">
+
+                    <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1152/height=648/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9kNjQ4ZjViNi1iYjVmLTQ1MGUtODczMy05MGFlZmVjYmQwOWUuanBn" alt="">
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="box44">
+
+        <h1>Do more in the app</h1>
+
+        <div class="box40">
+
+            <div class="box41">
+
+                <div class="box42">
+                    <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2304/height=2304/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9hNTk5ODZhZC0wZDlmLTQzOTYtODUzOS0zODliY2U5N2Y1NzkucG5n" alt="">
+
+                </div>
+
+
+                <div class="box43">
+
+                    <h3>Download the uber app <i class="fa-solid fa-arrow-right"></i></h3>
+
+                    
+
+                    <p>Scan to Download</p>
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="box41">
+
+                <div class="box42">
+                    <img src="https://tb-static.uber.com/prod/udam-assets/e24f1914-1e23-4896-ad77-22e88c37c2f9.svg" alt="">
+
+                </div>
+
+
+                <div class="box43">
+
+                    <h3>Sign up to ride <i class="fa-solid fa-arrow-right arrow"></i></h3>
+                    
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+
+
+
+    <div class="box61">
+        <div class="box50">
+            
+
+            <div class="box51">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAACUCAMAAABLLAe1AAAAY1BMVEUAAAD////q6uowMDBoaGjLy8sZGRmLi4seHh7g4OCSkpLW1taAgIAjIyPOzs7ExMTz8/M+Pj41NTWampqvr69PT0+hoaFXV1cJCQkqKipubm6+vr50dHS2trYTExNKSkpfX1+QhiKsAAADf0lEQVR4nO3Y65aqIAAFYMKMvIyammjeev+nPNw0oWaW58zU5Fn7+1OBtmQrCBACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADx2qxE+is1vai9JWlDap7yfl8Vcu7TWO/k7YO6WHQBRSUepR8SX6+JVLew0EgAAQAAJAAAhgXQBD80USw9Mu8blWB7BvqRRV+f2fxKmsCtLuVsSrquq5+IMiTfx3foJWBXAknfw0fM8+OLxVZWwqZPJnTCpV7JzwVlYFcEp3lmJx6DWzqiKui1UAnTlv6wHQyNzfbGpsPz3UdZw5dYH+LxWAOW/zAegW+mXIita0qTQJ6K4h6lgc9rouUCsrNp0XREnUvLhRf2NtAH6sa7ww0J29lr/O6kfE9CsgL9XRqfxlAqAFb47vPAauDaC8PcVc3Wg6iq8fpbrH41zH1OEXMgVAr69ow7esC6Bf7gicVVkh7jOX/T7ji7pCJUKmAOLnN+C7VgXgbJhc1M31yKCaGy6rcjXuNyaA7NlX/wNWBVDatV4iC8+kkZ2Bnqw6NSlgJoD2udf+I9YEEFyd6lj1AXJST0e81FWyV6QmgIK8v39aDF307R13nwhMACF5f2sCSNyT9vo2888CoFsKQI1anVOafx3AVQdw/h8CGNSrvKjt0j21uoC7ALzokVGPAUV4h20oAH2lidPL1SLutha4PDqHkVw+CMnjee52Ariqh9Z+lx18KwD3NZirueBIGnUYJ49sJ4BRTed9q0yv8G8BOO9B9RYMPPPlboRQthNArVu7vNYLdQLY+csnRL/95CxXT4qtZlaRXhlsJwDCA53A1JcP0+7PcjGUzpPhQb/8EhWJDo/NI0gjJsdZdyCbCmBauUYdP3n5uC/nl9lyOUwZFwkN+VVvcmV65mC2itr9STR6OJkdIE62FcDH1GTqt+m0ieMGIDp9XxRVqvd9zHbAtDYWD0QpKhP9vZ33AzYSAMnLnS0rrXlA0Lv17DCdy5O7c9XSeVMBkIbRZRsoc6bCXmjVJ/vFvGmsrPYHZkDYVgBiPC/mzV1ajTWRDc7E/EfNdYK6PldzfdA5kwZe3urC0WSjhsctrAYnQ87D3k/a4urJLpyfBPGc1/IzJ3r4SxO/jMf7Ld6DPLdtSzZ686PxIU98681AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPh1fwB3DykVvQoE5QAAAABJRU5ErkJggg==" alt="">
+            </div>
+
+
+            <div class="box53">
+
+                <a href=""><p>Visit Help Center</p></a>
+
+            </div>
+
+
+            <div class="box54">
+
+                <div>
+
+                    <h3>Company</h3>
+
+                    <a href="">
+                        <p>About us</p>
+                        <p>Our offerings</p>
+                        <p>Newsroom</p>
+                        <p>Investors</p>
+                        <p>Blog</p>
+                        <p>Careers</p>
+                        <p>uber one</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+
+                <div>
+
+                    <h3>Products</h3>
+
+                    <a href="">
+                        <p>Ride</p>
+                        <p>Drive</p>
+                        <p>Eat</p>
+                        <p>uber for Business</p>
+                        <p>uber Freight</p>
+                        <p>Gift cards</p>
+                        <p>uber Health</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+                <div>
+
+                    <h3>Global citizenship</h3>
+
+                    <a href="">
+                        <p>Safety</p>
+                        <p>Sustainability</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+
+                <div>
+
+                    <h3>Travel</h3>
+
+                    <a href="">
+                        <p>Reserve</p>
+                        <p>Airports</p>
+                        <p>Cities</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+            <!-- <div>
+
+                <i class="fa-brands fa-linkedin"></i>
+
+
+
+                <i class="fa-brands fa-youtube"></i>
+
+
+            </div> -->
+
+
+
+            <div class="box55">
+
+                <img src="https://tb-static.uber.com/prod/udam-assets/07335cd8-47d5-51a0-a07b-125195eb4cea.svg" alt="">
+
+
+
+                <img src="https://tb-static.uber.com/prod/udam-assets/e723f2d5-90c4-5d3b-ad4d-c36fa5597879.svg" alt="">
+            </div>
+
+
+
+            <div class="box56">
+
+                <div>
+                    <p>© 2026 Uber Technologies Inc</p>
+                </div>
+
+                <div class="box57">
+                    
+                    <div><a href=""></a><p>Privacy</p> </a></div>
+
+                    <div><a href=""></a><p>Accessbility</p> </a></div>
+
+                    <div><a href=""></a><p>Terms</p> </a></div>
+                
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+        </div>
+    </div>
+
+
+
+    <!-- <div class="box70"> -->
+        <div class="box60">
+            <button>See prices</button>
+        </div>
+    <!-- </div> -->
+
+
+
+
+
+
+</body>
+</html>

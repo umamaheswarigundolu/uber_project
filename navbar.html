@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+
+        body{
+            margin: 0%;
+        }
+        .navbar{
+            display: flex;
+            align-items: baseline;
+            border: 2px solid black;
+            height: 60px;
+            gap: 10px;
+            background-color: black;
+            font-size: 2rem;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-family: sans-serif;
+            
+
+            /* position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60px; 
+            z-index: 1000  */
+           
+        }
+        .navbar-one{
+            display: flex;
+            align-items: baseline;
+            /* justify-content: center; */
+            /* border: 2px solid white; */
+            position: relative;
+            bottom: 23px;
+            gap: 29px;
+            background-color: black;
+            color: white;
+            font-size: 0.9rem;
+            width: 60%;
+            font-weight: bold;
+        }
+        .navbar img{
+            width: 100px;
+            height: 60px;
+
+        }
+        .navbar-end{
+            display: flex;
+            /* border: 2px solid white; */
+            align-items: baseline;
+            gap: 10px;
+            margin-left: 350px;
+            width: 60%;
+            padding-right: 30px;
+            /* margin-left: 60%; */
+        }
+        .navbar-end button{
+            width: 90px;
+            height: 35px;
+            border-radius: 15px;
+            /* padding-top: 10px;
+            padding-bottom: 10px; */
+            /* margin-left: 30px; */
+        }
+        .signup button{
+            padding-left: 20px;
+            padding-right: 20px;
+            /* padding-top: 20px; */
+            /* padding-bottom: 20px; */
+        }
+        .navbar-end .navbar-img{
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            /* border: 2px solid white; */
+            /* padding-top: 15px; */
+            /* margin-top: 9px; */
+            position: relative;
+            top: 5px;
+            font-weight: bold;
+        }
+        .navbar-end .navbar-img img{
+            width: 20px;
+            height: 20px;
+
+        }
+        .navbar-end .navbar-img p{
+            position: relative;
+            bottom: 5px;
+            font-weight: bold;
+        }
+        .dropdown{
+           border: 2px solid white;
+            border-radius: 15px;
+            position: relative;
+            bottom: 12px;
+            width: 200px;
+            height: 42px;
+            /* background-color: brown; */
+            /* flex-basis: 300px; */
+            padding: 5px 20px 0px 20px;
+            text-align: center;
+            border: none;
+            outline: none;
+        
+        }
+        .dropdown select{
+            /* border: 2px solid white; */
+            background-color: black;
+            border-radius: 15px;
+            color: white;
+            width: 80px;
+            height: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            font-family: sans-serif;
+            border: none;
+            outline: none;
+            text-align: center;
+            text-align: justify;
+            position: relative;
+            bottom: -13px;
+            /* margin-top: 10px; */
+            
+            
+        }
+        /* .dropdown option{
+            width: 600px;
+        } */
+        .content{
+            /* border: 2px solid white; */
+            border-radius: 15px;
+            width: 100px;
+            /* background-color: brown; */
+            /* flex-basis: 300px; */
+            padding: 0px 10px 0px 10px;
+            text-align: center;
+        }
+        .content1{
+            /* border: 2px solid white; */
+            border-radius: 15px;
+            width: 60px;
+            /* background-color: brown; */
+            /* flex-basis: 300px; */
+            padding: 0px 0px 0px 0px;
+            text-align: center;
+        }
+        .content:hover{
+            background-color: #1A1A1A;
+        }
+        .content1:hover{
+            background-color: #1A1A1A;
+        }
+        /* .dropdown:hover{
+            background-color: #1A1A1A;
+            color: #1A1A1A;
+        } */
+        .dropdown select:hover{
+            background-color: #1A1A1A;
+        }
+        .option{
+            background-color: white;
+            color: black;
+            width: 200px;
+            padding: 10px 10px 10px 10px;
+        }
+        .option:focus{
+            width: auto;
+            /* min-width: 200px; */
+        }
+        .navbar-two{
+            display: flex;
+            gap: 600px;
+            /* border: 2px solid black; */
+            margin-left: 35px;
+            margin-right: 30px;
+            margin-top: 5px;
+            font-family: sans-serif;
+            
+        }
+        .navbar-three{
+            display: flex;
+            gap: 20px;
+            font-size: 0.9rem;
+            color: gray;
+        }
+        .ride{
+            font-size: 1.7rem;
+            position: relative;
+            bottom: 25px;
+            top: 6px;
+            font-weight: bold;
+            font-family: sans-serif;
+            /* border: 2px solid black; */
+            border-radius: 39px;
+            padding: 3px;
+            padding-top: 3px;
+            /* margin-top: 3px; */
+            margin: 0%;
+            margin-bottom: 2px;
+            width: 60px;
+            height: 50px;
+        }
+        .ride p{
+            position: relative;
+            bottom: 25px;
+        }
+        .ride:hover{
+            background-color: #F5F5F5;
+        }
+        .navbar-three p:hover{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+
+        <div>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAACUCAMAAABLLAe1AAAAY1BMVEUAAAD////q6uowMDBoaGjLy8sZGRmLi4seHh7g4OCSkpLW1taAgIAjIyPOzs7ExMTz8/M+Pj41NTWampqvr69PT0+hoaFXV1cJCQkqKipubm6+vr50dHS2trYTExNKSkpfX1+QhiKsAAADf0lEQVR4nO3Y65aqIAAFYMKMvIyammjeev+nPNw0oWaW58zU5Fn7+1OBtmQrCBACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADx2qxE+is1vai9JWlDap7yfl8Vcu7TWO/k7YO6WHQBRSUepR8SX6+JVLew0EgAAQAAJAAAhgXQBD80USw9Mu8blWB7BvqRRV+f2fxKmsCtLuVsSrquq5+IMiTfx3foJWBXAknfw0fM8+OLxVZWwqZPJnTCpV7JzwVlYFcEp3lmJx6DWzqiKui1UAnTlv6wHQyNzfbGpsPz3UdZw5dYH+LxWAOW/zAegW+mXIita0qTQJ6K4h6lgc9rouUCsrNp0XREnUvLhRf2NtAH6sa7ww0J29lr/O6kfE9CsgL9XRqfxlAqAFb47vPAauDaC8PcVc3Wg6iq8fpbrH41zH1OEXMgVAr69ow7esC6Bf7gicVVkh7jOX/T7ji7pCJUKmAOLnN+C7VgXgbJhc1M31yKCaGy6rcjXuNyaA7NlX/wNWBVDatV4iC8+kkZ2Bnqw6NSlgJoD2udf+I9YEEFyd6lj1AXJST0e81FWyV6QmgIK8v39aDF307R13nwhMACF5f2sCSNyT9vo2888CoFsKQI1anVOafx3AVQdw/h8CGNSrvKjt0j21uoC7ALzokVGPAUV4h20oAH2lidPL1SLutha4PDqHkVw+CMnjee52Ariqh9Z+lx18KwD3NZirueBIGnUYJ49sJ4BRTed9q0yv8G8BOO9B9RYMPPPlboRQthNArVu7vNYLdQLY+csnRL/95CxXT4qtZlaRXhlsJwDCA53A1JcP0+7PcjGUzpPhQb/8EhWJDo/NI0gjJsdZdyCbCmBauUYdP3n5uC/nl9lyOUwZFwkN+VVvcmV65mC2itr9STR6OJkdIE62FcDH1GTqt+m0ieMGIDp9XxRVqvd9zHbAtDYWD0QpKhP9vZ33AzYSAMnLnS0rrXlA0Lv17DCdy5O7c9XSeVMBkIbRZRsoc6bCXmjVJ/vFvGmsrPYHZkDYVgBiPC/mzV1ajTWRDc7E/EfNdYK6PldzfdA5kwZe3urC0WSjhsctrAYnQ87D3k/a4urJLpyfBPGc1/IzJ3r4SxO/jMf7Ld6DPLdtSzZ686PxIU98681AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPh1fwB3DykVvQoE5QAAAABJRU5ErkJggg==" alt="">
+        </div>
+
+        <div class="navbar-one">
+            <div class="content">
+                <p>Ride</p>
+            </div>
+
+            <div class="content">
+                <p>Drive</p>
+            </div>
+
+            <div class="content">
+                <p>Business</p>
+            </div>
+
+            <div class="dropdown"  >
+                <!-- <p>About</p> -->
+                <select name="" id="" style=" width: 100px;height:38px; padding: 5px 0px 5px 0px;">
+                    <option class="option" value=""  selected>About</option>
+                    <option class="option" value="" disabled selected>About Us</option>
+                    <option class="option" value="">Our offerings</option>
+                    <option class="option" value="">How uber works</option>
+                    <option class="option" value="">Sustainability</option>
+                    <option class="option" value="">Explore</option>
+                    <option class="option" value="">Newsroom</option>
+                    <option class="option" value="">investors relations</option>
+                    <option class="option" value="">Autonomous</option>
+                    <option class="option" value="">Blog</option>
+                    <option class="option" value="">careers</option>
+                </select>
+            </div>
+
+
+            <div class="navbar-end">
+                <div class="navbar-img content1">
+                    <div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEnuD3MkhyfEcKgV3uzoAIFRANuENmUTBXVA&s" alt="">
+                    </div>
+
+                    <div>
+                         <p>EN</p>
+                    </div>
+                </div>
+
+
+
+                <div class="content1">
+                    <p>help</p>
+                </div>
+
+
+
+                <div class="content1">
+                    <p>Log in</p>
+                </div>
+
+
+                <div class="signup">
+                    <button>sign Up</button>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <div class="navbar-two">
+
+        <div class="ride">
+            <p>Ride</p>
+        </div>
+        <div class="navbar-three">
+
+            <div><p>Request a ride</p></div>
+            <div><p>Reserve a ride</p></div>
+            <div><p>See prices</p></div>
+            <div><p>Explore ride options</p></div>
+            <div><p>Airport rides</p></div>
+
+
+        </div>
+
+
+
+    </div>
+</body>
+</html>

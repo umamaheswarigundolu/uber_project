@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+
+        .box50{
+            border: 2px solid black;
+            margin-left: 50px;
+            margin-right: 50px;
+            padding-top: 90px;
+            background-color: black;
+        }
+        .box51 img{
+            width: 100px;
+            height: 60px;
+
+        }
+        .box53{
+            /* border: 2px solid black; */
+            width: 120px;
+            height: 70px;
+            margin-top: 20px;
+            margin-left: 23px;
+            font-size: 1rem;
+        }
+        .box53 a{
+            text-decoration: none;
+            color: white;
+            font-family: sans-serif;
+        }
+        .box53:hover{
+            border-bottom: 2px solid white;
+            /* border: none; */
+        }
+        .box54{
+            display: flex;
+            gap: 200px;
+            margin-top: 15px;
+            margin-left: 23px;
+        }
+        .box54 a{
+            text-decoration: none;
+            color: white;
+            font-family: sans-serif;
+        }
+        .box54 h3{
+            font-family: sans-serif;
+            color: white;
+            /* margin-bottom: 15px; */
+        }
+        .box54 p:hover{
+            color: grey;
+        }
+        .box55 img{
+            width: 150px;
+            height: 80px;
+        }
+        .box56{
+            display: flex;
+            gap: 780px;
+            /* padding: 20px; */
+        }
+        .box56 p{
+            color: grey;
+            font-size: 0.8rem;
+        }
+        .box57{
+            display: flex;
+            gap: 30px;
+            
+        }
+        .box57 a{
+            text-decoration: none;
+        }
+        .box57 p:hover{
+            color: white;
+        }
+
+        .box60{
+            /* border: 2px solid black; */
+            height: 100px;
+            text-align: center;
+            /* padding-top: 50px; */
+            /* position: relative;
+            top: 30px; */
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background-color: white;
+            
+        }
+        .box60 button{
+            position: relative;
+            top: 30px;
+            width: 97%;
+            height: 50px;
+            font-size: 1.2rem;
+            background-color: black;
+            color: white;
+            font-family: sans-serif;
+            /* padding: 13px 0px 13px 0px; */
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            border: 2px solid white;
+        }
+        .box61{
+            border: 2px solid black;
+            background-color: black;
+            margin-bottom: 90px;
+            /* position: fixed;
+            top: 0; */
+        }
+        /* .box70{
+            border: 2px solid white;
+        } */
+
+    </style>
+</head>
+<body>
+    <div class="box61">
+        <div class="box50">
+            
+
+            <div class="box51">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAACUCAMAAABLLAe1AAAAY1BMVEUAAAD////q6uowMDBoaGjLy8sZGRmLi4seHh7g4OCSkpLW1taAgIAjIyPOzs7ExMTz8/M+Pj41NTWampqvr69PT0+hoaFXV1cJCQkqKipubm6+vr50dHS2trYTExNKSkpfX1+QhiKsAAADf0lEQVR4nO3Y65aqIAAFYMKMvIyammjeev+nPNw0oWaW58zU5Fn7+1OBtmQrCBACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADx2qxE+is1vai9JWlDap7yfl8Vcu7TWO/k7YO6WHQBRSUepR8SX6+JVLew0EgAAQAAJAAAhgXQBD80USw9Mu8blWB7BvqRRV+f2fxKmsCtLuVsSrquq5+IMiTfx3foJWBXAknfw0fM8+OLxVZWwqZPJnTCpV7JzwVlYFcEp3lmJx6DWzqiKui1UAnTlv6wHQyNzfbGpsPz3UdZw5dYH+LxWAOW/zAegW+mXIita0qTQJ6K4h6lgc9rouUCsrNp0XREnUvLhRf2NtAH6sa7ww0J29lr/O6kfE9CsgL9XRqfxlAqAFb47vPAauDaC8PcVc3Wg6iq8fpbrH41zH1OEXMgVAr69ow7esC6Bf7gicVVkh7jOX/T7ji7pCJUKmAOLnN+C7VgXgbJhc1M31yKCaGy6rcjXuNyaA7NlX/wNWBVDatV4iC8+kkZ2Bnqw6NSlgJoD2udf+I9YEEFyd6lj1AXJST0e81FWyV6QmgIK8v39aDF307R13nwhMACF5f2sCSNyT9vo2888CoFsKQI1anVOafx3AVQdw/h8CGNSrvKjt0j21uoC7ALzokVGPAUV4h20oAH2lidPL1SLutha4PDqHkVw+CMnjee52Ariqh9Z+lx18KwD3NZirueBIGnUYJ49sJ4BRTed9q0yv8G8BOO9B9RYMPPPlboRQthNArVu7vNYLdQLY+csnRL/95CxXT4qtZlaRXhlsJwDCA53A1JcP0+7PcjGUzpPhQb/8EhWJDo/NI0gjJsdZdyCbCmBauUYdP3n5uC/nl9lyOUwZFwkN+VVvcmV65mC2itr9STR6OJkdIE62FcDH1GTqt+m0ieMGIDp9XxRVqvd9zHbAtDYWD0QpKhP9vZ33AzYSAMnLnS0rrXlA0Lv17DCdy5O7c9XSeVMBkIbRZRsoc6bCXmjVJ/vFvGmsrPYHZkDYVgBiPC/mzV1ajTWRDc7E/EfNdYK6PldzfdA5kwZe3urC0WSjhsctrAYnQ87D3k/a4urJLpyfBPGc1/IzJ3r4SxO/jMf7Ld6DPLdtSzZ686PxIU98681AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPh1fwB3DykVvQoE5QAAAABJRU5ErkJggg==" alt="">
+            </div>
+
+
+            <div class="box53">
+
+                <a href=""><p>Visit Help Center</p></a>
+
+            </div>
+
+
+            <div class="box54">
+
+                <div>
+
+                    <h3>Company</h3>
+
+                    <a href="">
+                        <p>About us</p>
+                        <p>Our offerings</p>
+                        <p>Newsroom</p>
+                        <p>Investors</p>
+                        <p>Blog</p>
+                        <p>Careers</p>
+                        <p>uber one</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+
+                <div>
+
+                    <h3>Products</h3>
+
+                    <a href="">
+                        <p>Ride</p>
+                        <p>Drive</p>
+                        <p>Eat</p>
+                        <p>uber for Business</p>
+                        <p>uber Freight</p>
+                        <p>Gift cards</p>
+                        <p>uber Health</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+                <div>
+
+                    <h3>Global citizenship</h3>
+
+                    <a href="">
+                        <p>Safety</p>
+                        <p>Sustainability</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+
+                <div>
+
+                    <h3>Travel</h3>
+
+                    <a href="">
+                        <p>Reserve</p>
+                        <p>Airports</p>
+                        <p>Cities</p>
+
+                    </a>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+            <!-- <div>
+
+                <i class="fa-brands fa-linkedin"></i>
+
+
+
+                <i class="fa-brands fa-youtube"></i>
+
+
+            </div> -->
+
+
+
+            <div class="box55">
+
+                <img src="https://tb-static.uber.com/prod/udam-assets/07335cd8-47d5-51a0-a07b-125195eb4cea.svg" alt="">
+
+
+
+                <img src="https://tb-static.uber.com/prod/udam-assets/e723f2d5-90c4-5d3b-ad4d-c36fa5597879.svg" alt="">
+            </div>
+
+
+
+            <div class="box56">
+
+                <div>
+                    <p>© 2026 Uber Technologies Inc</p>
+                </div>
+
+                <div class="box57">
+                    
+                    <div><a href=""></a><p>Privacy</p> </a></div>
+
+                    <div><a href=""></a><p>Accessbility</p> </a></div>
+
+                    <div><a href=""></a><p>Terms</p> </a></div>
+                
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+        </div>
+    </div>
+
+    <!-- <div class="box70"> -->
+        <div class="box60">
+            <button>See prices</button>
+        </div>
+    <!-- </div> -->
+</body>
+</html>

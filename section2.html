@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+    <style>
+
+
+
+        .container{
+            display: flex;
+            gap: 30px;
+            margin-left: 40px;
+            margin-right: 20px;
+        }
+        .request{
+            /* border: 2px solid black; */
+            width: 600px;
+            height: 600px;
+
+        }
+
+
+        .request1{
+            /* border: 2px solid black; */
+            display: flex;
+            gap: 10px;
+            margin-top: 30px;
+            font-size: 1.2rem;
+            /* font-weight: bold; */
+            font-family: sans-serif;
+        }
+        .request a{
+            color: black;
+        }
+        .request-image img{
+            width: 600px;
+            height: 600px;
+        }
+        .heading{
+            /* border: 2px solid black; */
+            position: relative;
+            bottom: 35px;
+        }
+        .heading h1{
+            font-size: 3.5rem;
+            font-family: sans-serif;
+           
+        }
+        .heading1{
+            /* border: 2px solid black; */
+            position: relative;
+            bottom: 30px;
+        }
+        .heading1 i{
+            color: #25A154;
+        }
+        .heading1 b{
+            font-family: sans-serif;
+            padding-left: 15px;
+        }
+        .request p{
+            position: relative;
+            bottom: 38px;
+            padding-left: 30px;
+        }
+
+
+
+
+
+/* 
+        .route{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            width: 600px;
+            margin: 50px auto;
+        }
+
+        .point{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        button{
+            padding: 10px 18px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+        }
+
+        /* The connecting line */
+        /* .line{
+            flex: 1;
+            height: 2px;
+            background-color: #cfcfcf;
+        } */
+
+        /* Icons */
+        /* .dot{
+            width: 12px;
+            height: 12px;
+            background: black;
+            border-radius: 50%;
+        } */
+
+        /* .square{
+            width: 12px;
+            height: 12px;
+            border: 2px solid black;
+        }  */
+
+
+
+
+        /* .button-class{ */
+            /* border: 2px solid black; */
+            /* margin-left: 20px; */
+            /* height: 100px; */
+        /* } */
+        .button-class button{
+            height:50px;
+            width: 190px;
+            border-radius: 99px;
+            font-size: 1.2rem;
+            background-color: #F3F3F3;
+            border: none;
+            outline: none;
+            
+        }
+
+
+       /* .input-box{
+            position: relative;
+            width: 300px;
+            margin-top: 30px;
+            
+        }
+
+        .input-box input{
+            width: 100%;
+            padding: 20px 10px 10px 10px; 
+            border: 2px solid #333;
+            outline: none;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            padding-left: 20px;
+            position: relative;
+            bottom: 25px;
+        } */
+
+        /* .input-box label{ */
+            /* position: absolute;
+            left: 12px;
+            top: 18px; */
+            /* bottom: 60px; */
+            /* font-size: 16px;
+            color: gray;
+            transition: 0.3s;
+            pointer-events: none;
+            position: relative;
+            bottom: 60px;
+        } */
+
+        /* Move label upward but stay INSIDE box */
+        /* .input-box input:focus + label */
+        /* .input-box input:valid + label */
+        /* { */
+            /* top: 5px;       stays inside */
+            /* font-size: 12px;
+            color: gray; */
+            /* position: relative;
+            bottom: 55px; */
+        /* } */
+        /* .subhead2{
+            display: flex;
+            border: 2px solid black;
+            justify-content: baseline;
+            border-radius: 6px;
+            margin-left: 10px;
+            height: 60px;
+            width: 400px;
+            margin-top: 30px;
+            
+        }
+        .subhead2 i{
+            position: relative;
+            top: 25px;
+            bottom: 20px;
+        } */
+
+        .subhead2{
+            display: flex;
+            border: 2px solid black;
+            margin-top: 20px;
+            height: 45px;
+            width: 350px;
+            border-radius: 9px;
+            padding-left: 10px;
+            background-color: #F3F3F3;
+            border: none;
+            outline: none;
+        }
+
+        .subhead2 label{
+            position: relative;
+            bottom: 30px;
+            padding-left: 9px;
+            
+            
+        }
+
+        .subhead2 input{
+            height: 39px;
+            border: none;
+            outline: none;
+            width: 300px;
+            background-color: #F3F3F3;
+        }
+
+        .subhead2 i{
+            position: relative;
+            top: 13px;
+        }
+
+        .subhead3{
+            display: flex;
+            border: 2px solid black;
+            margin-top: 15px;
+            height: 45px;
+            width: 350px;
+            border-radius: 9px;
+            padding-left: 10px;
+            background-color: #F3F3F3;
+            border: none;
+            outline: none;
+        }
+
+        .subhead3 label{
+            position: relative;
+            bottom: 30px;
+            padding-left: 9px;
+           
+        }
+        .subhead3 input{
+            height: 39px;
+            width: 300px;
+            border: none;
+            outline: none;
+            background-color: #F3F3F3;
+        }
+        .subhead3 i{
+            position: relative;
+            top: 13px;
+        }
+
+        /* .input-box i{
+            border: 2px solid black;
+            position: relative;
+            bottom: 20px;
+
+        } */
+
+        .subhead4{
+            display: flex;
+            /* border: 2px solid black; */
+
+        }
+        .subhead4 i{
+            /* border: 2px solid black; */
+            /* margin-right: 20px; */
+            /* padding-right: 20px; */
+            position: relative;
+            right: 10px;
+            font-size: 1.3rem;
+           
+        }
+        .line{
+            /* border: 2px solid black; */
+            width: 70px;
+            transform: rotate(90deg);
+            position: relative;
+            top: 8px;
+            right: 15px;
+            background: black;
+            font-weight: bold;
+        }
+        
+
+        .button1{
+            margin-top: 20px;
+        }
+        .button1 button{
+            width: 130px;
+            height: 45px;
+            font-size: 1.2rem;
+            border-radius: 10px;
+            color: white;
+            background-color: black;
+            border: none;
+            outline: none;
+        }
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="request">
+
+            <div class="request1">
+                <div>
+                    <i class="fa-solid fa-location-dot"></i> 
+                </div>
+            
+                <div>
+                    Vijayawada, IN   
+                </div>
+
+                <div>
+                    <a href="">   Change city</a>
+                </div>
+
+            </div>
+
+
+            <div class="heading">
+
+                <h1>Request a ride for now or later</h1>
+            </div>
+
+            <div class="heading1">
+
+                <i class="fa-solid fa-tag"></i><b>Up to 50% off your first 5 Uber rides. <span style="font-weight: 100;">T&Cs apply.*</span></b>
+            </div>
+
+            <p>*Valid within 15 days of signup.</p>
+
+
+
+
+
+
+            <!-- <div class="route">
+                <div class="point">
+                    <div class="dot"></div>
+                    <button>Pickup location</button>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="point">
+                    <div class="square"></div>
+                    <button>Dropoff location</button>
+                </div>
+            </div> -->
+
+
+            <div class="button-class">
+
+                <button> <i class="fa-solid fa-clock"></i> Pickup now   <i class="fa-solid fa-angle-down"></i></button>
+            </div>
+
+
+
+
+            <div class="subhead2">
+                <div>
+
+                    <i class="fa-solid fa-circle-dot"></i>
+                </div>
+
+
+                <div class="subhead4">
+
+                    <div class="input-box">
+                        <input type="text" >
+                        <label> Pickup location </label>
+                    </div>
+
+
+                    <div><i class="fa-solid fa-location-arrow"></i></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="line"><hr></div>
+
+
+            <div class="subhead3">
+
+                <div>
+                    <i class="fa-solid fa-square" ></i>
+                </div>
+
+                <div class="input-box">
+                    <input type="text">
+                    <label>Dropoff location</label>
+                </div>
+
+            </div>
+
+
+            <div class="button1">
+                <button>See prices</button>
+            </div>
+
+
+
+        
+        </div>
+
+
+
+
+        <div class="request-image">
+
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1344/height=1344/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy80MmEyOTE0Ny1lMDQzLTQyZjktODU0NC1lY2ZmZmUwNTMyZTkucG5n" alt="">
+        </div>
+
+
+
+
+
+
+
+    </div>
+</body>
+</html>
